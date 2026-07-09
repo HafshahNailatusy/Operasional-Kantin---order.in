@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Operasional — order.in</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <header class="mobile-header">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="mobile-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        <div style="width: 24px;"></div> 
+      </header>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <aside class="sidebar" id="sidebarMenu">
+        <div class="sidebar-user-profile">
+          <div class="user-avatar-wrap">
+            <img src="/TUGASAKHIR/assets/exProfil.png" alt="Foto Hafs" class="user-avatar" />
+          </div>
+          <div class="user-info">
+            <span class="user-name">hafs</span>
+            <span class="user-username">hafshah</span>
+          </div>
+        </div>
+
+        <div class="sidebar-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        
+        <hr class="sidebar-divider" />
+        
+        <nav class="sidebar-nav">
+          <a href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/dashboard-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Dashboard</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/operasional/operasional.html" class="nav-item active" aria-current="page">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/operasional-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Operasional</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/status-pesanan/status-pesanan.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/pesanan-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label nav-label-pesan">Pesanan</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/profil/profil.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/profil-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Profil</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <a href="/TUGASAKHIR/pages/login/login.html" class="nav-item logout">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/keluar-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Keluar</span>
+          </a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <img
+          class="background"
+          src="/TUGASAKHIR/assets/background-desktop.png"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <div class="content-wrapper">
+          <div class="menu-section">
+            <div class="search-wrap">
+              <span class="search-icon">
+                <img src="/TUGASAKHIR/assets/search-hijau.png" class="search-icon" alt="" />
+              </span>
+              <input class="search-input" type="text" placeholder="Cari Menu..." />
+            </div>
+
+            <div class="filter-row">
+              <button class="filter-btn active">Makanan</button>
+              <button class="filter-btn">Minuman</button>
+              <button class="filter-btn">Nasi</button>
+              <button class="filter-btn">Sayur</button>
+              <button class="filter-btn">Snack</button>
+            </div>
+
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="menu-img-wrap">
+                  <img src="/TUGASAKHIR/assets/nasi-goreng.png" alt="Nasi Goreng Ikan Asin" />
+                </div>
+                <div class="menu-info">
+                  <p class="menu-nama">Nasi Goreng Ikan Asin</p>
+                  <p class="menu-harga">Rp 13.000</p>
+                </div>
+                <button class="btn-tambah" aria-label="Tambah Nasi Goreng Ikan Asin">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="menu-card">
+                <div class="menu-img-wrap">
+                  <img src="/TUGASAKHIR/assets/bakso.png" alt="Bakso" />
+                </div>
+                <div class="menu-info">
+                  <p class="menu-nama">Bakso</p>
+                  <p class="menu-harga">Rp 10.000</p>
+                </div>
+                <button class="btn-tambah" aria-label="Tambah Bakso">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="menu-card">
+                <div class="menu-img-wrap">
+                  <img src="/TUGASAKHIR/assets/ikan-bakar.png" alt="Ikan Bakar" />
+                </div>
+                <div class="menu-info">
+                  <p class="menu-nama">Ikan Bakar</p>
+                  <p class="menu-harga">Rp 15.000</p>
+                </div>
+                <button class="btn-tambah" aria-label="Tambah Ikan Bakar">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="menu-card">
+                <div class="menu-img-wrap">
+                  <img src="/TUGASAKHIR/assets/ayam-geprek.png" alt="Ayam Geprek" />
+                </div>
+                <div class="menu-info">
+                  <p class="menu-nama">Ayam Geprek</p>
+                  <p class="menu-harga">Rp 14.000</p>
+                </div>
+                <button class="btn-tambah" aria-label="Tambah Ayam Geprek">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="menu-card">
+                <div class="menu-img-wrap">
+                  <img src="/TUGASAKHIR/assets/sup-ayam.png" alt="Sup Ayam" />
+                </div>
+                <div class="menu-info">
+                  <p class="menu-nama">Sup Ayam</p>
+                  <p class="menu-harga">Rp 15.000</p>
+                </div>
+                <button class="btn-tambah" aria-label="Tambah Sup Ayam">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="menu-card">
+                <div class="menu-img-wrap">
+                  <img src="/TUGASAKHIR/assets/nasi-goreng.png" alt="Nasi Goreng Ayam" />
+                </div>
+                <div class="menu-info">
+                  <p class="menu-nama">Nasi Goreng Ayam</p>
+                  <p class="menu-harga">Rp 13.000</p>
+                </div>
+                <button class="btn-tambah" aria-label="Tambah Nasi Goreng Ayam">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="keranjang-section">
+            <h2 class="keranjang-title">Keranjang</h2>
+            <div class="keranjang-scroll-area">
+              <ul class="keranjang-list">
+                <li class="keranjang-item">
+                  <div class="kj-img-wrap">
+                    <img src="/TUGASAKHIR/assets/nasi-goreng.png" alt="Nasi Goreng Ikan Asin" />
+                  </div>
+                  <div class="kj-info">
+                    <p class="kj-nama">Nasi Goreng Ikan Asin</p>
+                  </div>
+                  <span class="kj-qty">1</span>
+                  <span class="kj-harga">Rp 13.000</span>
+                </li>
+                <li class="keranjang-item">
+                  <div class="kj-img-wrap">
+                    <img src="/TUGASAKHIR/assets/bakso.png" alt="Bakso" />
+                  </div>
+                  <div class="kj-info">
+                    <p class="kj-nama">Bakso</p>
+                  </div>
+                  <span class="kj-qty">1</span>
+                  <span class="kj-harga">Rp 10.000</span>
+                </li>
+              </ul>
+
+              <div class="catatan-wrap">
+                <label class="catatan-label" for="catatan">Catatan (Opsional)</label>
+                <textarea class="catatan-input" id="catatan" placeholder="Tulis Catatan..."></textarea>
+              </div>
+            </div>
+
+            <div class="keranjang-footer">
+              <div class="total-row">
+                <span class="total-label">Total</span>
+                <span class="total-nilai">Rp 23.000</span>
+              </div>
+              <button class="btn-bayar">BAYAR</button>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

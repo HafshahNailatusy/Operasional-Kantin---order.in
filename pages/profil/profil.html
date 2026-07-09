@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profil — order.in</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      
+      <header class="mobile-header">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="mobile-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        <div style="width: 24px;"></div> 
+      </header>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <aside class="sidebar" id="sidebarMenu">
+        <div class="sidebar-user-profile">
+          <div class="user-avatar-wrap">
+            <img src="/TUGASAKHIR/assets/exProfil.png" alt="Foto Profil" class="user-avatar" />
+          </div>
+          <div class="user-info">
+            <span class="user-name">hafs</span>
+            <span class="user-username">hafshah</span>
+          </div>
+        </div>
+
+        <div class="sidebar-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        <hr class="sidebar-divider" />
+        
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/dashboard-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Dashboard</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/pesanan-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Pesanan</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/operasional-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Operasional</span>
+          </a>
+          <a href="#" class="nav-item active" aria-current="page">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/profil-putih.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Profil</span>
+          </a>
+        </nav>
+        
+        <div class="sidebar-bottom">
+          <a href="#" class="nav-item logout">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/keluar-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Keluar</span>
+          </a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <img class="background-desktop-img" src="/TUGASAKHIR/assets/background-desktop.png" alt="" aria-hidden="true" />
+
+        <div class="profil-wrapper">
+          <h1 class="mobile-page-title">Profile</h1>
+          
+          <div class="profil-card">
+            <div class="profil-left">
+              <div class="foto-wrap">
+                <img
+                  src="/TUGASAKHIR/assets/exProfil.png"
+                  alt="Foto Profil"
+                  class="foto-profil"
+                  id="fotoPreview"
+                />
+              </div>
+              <label class="btn-ubah-foto" for="inputFoto">Ubah Foto</label>
+              <input
+                type="file"
+                id="inputFoto"
+                accept="image/*"
+                style="display:none"
+              />
+            </div>
+
+            <div class="profil-right">
+              <form action="#" method="post" novalidate>
+                <div class="form-group">
+                  <label class="form-label" for="nama">Nama</label>
+                  <input class="form-input" id="nama" name="nama" type="text" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">E-mail</label>
+                  <input class="form-input" id="email" name="email" type="email" autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="telepon">No. Telepon</label>
+                  <input class="form-input" id="telepon" name="telepon" type="number" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="alamat">Alamat</label>
+                  <input class="form-input" id="alamat" name="alamat" type="text" autocomplete="street-address" />
+                </div>
+              </form>
+            </div>
+          </div>
+          
+          <div class="simpan-wrap">
+            <button class="btn-simpan" type="button">Simpan Profil</button>
+          </div>
+        </div>
+      </main>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

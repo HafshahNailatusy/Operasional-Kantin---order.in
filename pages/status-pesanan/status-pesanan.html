@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Status Pesanan — order.in</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+
+      <header class="mobile-header">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="mobile-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        <div style="width: 24px;"></div> </header>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <aside class="sidebar" id="sidebarMenu">
+        
+        <div class="sidebar-user-profile">
+          <div class="user-avatar-wrap">
+            <img src="/TUGASAKHIR/assets/exProfil.png" alt="Foto Hafs" class="user-avatar" />
+          </div>
+          <div class="user-info">
+            <span class="user-name">hafs</span>
+            <span class="user-username">hafshah</span>
+          </div>
+        </div>
+
+        <div class="sidebar-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        
+        <hr class="sidebar-divider" />
+        
+        <nav class="sidebar-nav">
+          <a href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/dashboard-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Dashboard</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/operasional-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Operasional</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/status-pesanan/" class="nav-item active" aria-current="page">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/pesanan-putih.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label nav-label-pesan">Pesanan</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/profil/profil.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/profil-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Profil</span>
+          </a>
+        </nav>
+        
+        <div class="sidebar-bottom">
+          <a href="#" class="nav-item logout">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/keluar-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Keluar</span>
+          </a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <img class="background" src="/TUGASAKHIR/assets/background-desktop.png" alt="" aria-hidden="true" />
+
+        <div class="content-wrapper">
+          <div class="page-card">
+
+            <h1 class="page-title">Status Pesanan</h1>
+
+            <div class="kanban-grid">
+
+              <div class="kanban-col">
+                <div class="kanban-header menunggu">MENUNGGU</div>
+                <ul class="kanban-list">
+                  <li class="kanban-item">#077</li>
+                  <li class="kanban-item">#076</li>
+                  <li class="kanban-item">#075</li>
+                  <li class="kanban-item">#075</li>
+                  <li class="kanban-item">#075</li>
+                </ul>
+              </div>
+
+              <div class="kanban-col">
+                <div class="kanban-header diproses">DIPROSES</div>
+                <ul class="kanban-list">
+                  <li class="kanban-item">#074</li>
+                  <li class="kanban-item">#073</li>
+                  <li class="kanban-item">#072</li>
+                  <li class="kanban-item">#072</li>
+                  <li class="kanban-item">#072</li>
+                </ul>
+              </div>
+
+              <div class="kanban-col">
+                <div class="kanban-header siap">SIAP</div>
+                <ul class="kanban-list">
+                  <li class="kanban-item">#071</li>
+                  <li class="kanban-item">#070</li>
+                  <li class="kanban-item">#069</li>
+                  <li class="kanban-item">#069</li>
+                  <li class="kanban-item">#069</li>
+                </ul>
+              </div>
+
+              <div class="kanban-col">
+                <div class="kanban-header selesai">SELESAI</div>
+                <ul class="kanban-list">
+                  <li class="kanban-item">#068</li>
+                  <li class="kanban-item">#067</li>
+                  <li class="kanban-item">#066</li>
+                  <li class="kanban-item">#066</li>
+                  <li class="kanban-item">#066</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </main>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

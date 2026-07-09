@@ -1,0 +1,743 @@
+.LOGIN {
+  width: 100vw;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.LOGIN .background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.desktop-only {
+  display: none;
+}
+
+.login-mobile-logo {
+  display: block;
+  width: clamp(100px, 40vw, 160px);
+  height: auto;
+  margin: 0 auto 8px;
+}
+
+.mobile-register-hint {
+  display: block;
+  font-family: "Krub",sans-serif;
+  font-weight: 500;
+  color: #2d1f14;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.mobile-register-hint a {
+  color: #3f6849;
+  font-family: "Krub",  sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* mobile */
+@media (max-width: 599px) {
+  .LOGIN {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+  }
+ 
+  .LOGIN .background {
+    display: none;
+  }
+ 
+  .left-panel {
+    position: static;
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 24px 24px 40px;
+    box-sizing: border-box;
+  }
+
+  .left-welcome {
+    text-align: center;
+    margin-bottom: 4px;
+  }
+
+  .LOGIN .text-wrapper {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #37623b;
+    font-size: clamp(22px, 7vw, 32px);
+    text-align: center;
+    line-height: 1.1;
+    margin: 0;
+  }
+
+  .left-welcome-sub {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #5c3d2e;
+    font-size: clamp(12px, 3.5vw, 15px);
+    margin-top: 4px;
+  }
+
+  .LOGIN form {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 4px;
+  }
+
+  .LOGIN .text-wrapper-3,
+  .LOGIN .text-wrapper-4 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 600;
+    color: #3f6849;
+    font-size: 13px;
+    display: block;
+  }
+
+  .LOGIN .rectangle-2,
+  .LOGIN .rectangle-3 {
+    width: 100%;
+    height: 48px;
+    background-color: #fafdfa;
+    border-radius: 8px;
+    border: 1px solid #5c3d2e;
+    padding: 0 14px;
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: 14px;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+  }
+
+  .LOGIN .rectangle-2:focus-visible,
+  .LOGIN .rectangle-3:focus-visible {
+    border-color: #3f6849;
+    box-shadow: 0 0 0 2px rgba(63, 104, 73, 0.15);
+  }
+
+  .LOGIN .text-wrapper-2 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: 12px;
+    text-align: right;
+    display: block;
+  }
+
+  .LOGIN .frame {
+    width: 100%;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5b865f;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+    margin-top: 8px;
+  }
+
+  .LOGIN .text-wrapper-5 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .or-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .garis {
+    flex: 1;
+    border: none;
+    border-top: 1px solid rgba(155, 138, 138, 0.5);
+    margin: 0;
+  }
+
+  .or-text {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #9b8a8a;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .social-buttons {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .LOGIN .rectangle-4,
+  .LOGIN .rectangle-5 {
+    flex: 1;
+    height: 44px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    border: 1px solid #5c3d2e;
+    overflow: hidden;
+  }
+
+  .LOGIN .rectangle-4 a,
+  .LOGIN .rectangle-5 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .LOGIN .google-logo {
+    width: clamp(16px, 5vw, 40px);
+    height: auto;
+    object-fit: contain;
+  }
+
+  .LOGIN .facebook-logo {
+    width: clamp(16px, 5vw, 50px);
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+/* tablet */
+@media (min-width: 600px) and (max-width: 1023px) {
+  .LOGIN {
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff; 
+    min-height: 100vh;
+    justify-content: center;
+  }
+
+  .LOGIN .background {
+    display: none;
+  }
+
+  .login-mobile-logo {
+    width: clamp(120px, 20vw, 180px);
+    margin-bottom: 4px;
+  }
+
+  .left-panel {
+    position: static;
+    width: 90%;
+    max-width: 520px;
+    height: auto;
+    margin: 40px auto; 
+    padding: 24px 24px 40px; 
+    background: transparent; 
+    border-radius: 0;        
+    box-shadow: none;        
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    box-sizing: border-box;
+  }
+
+  .left-welcome {
+    text-align: center;
+    margin-bottom: 2px;
+  }
+
+  .LOGIN .text-wrapper {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #37623b;
+    font-size: clamp(24px, 4vw, 36px);
+    text-align: center;
+    line-height: 1.1;
+    margin: 0;
+  }
+
+  .left-welcome-sub {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #5c3d2e;
+    font-size: clamp(12px, 1.8vw, 15px);
+    margin-top: 4px;
+  }
+
+  .LOGIN form {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+    margin-top: 4px;
+  }
+
+  .LOGIN .text-wrapper-3,
+  .LOGIN .text-wrapper-4 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 600;
+    color: #3f6849;
+    font-size: 13px;
+    display: block;
+  }
+
+  .LOGIN .rectangle-2,
+  .LOGIN .rectangle-3 {
+    width: 100%;
+    height: 52px;
+    background-color: #fafdfa;
+    border-radius: 8px;
+    border: 1px solid #5c3d2e;
+    padding: 0 14px;
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: 14px;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+  }
+
+  .LOGIN .rectangle-2:focus-visible,
+  .LOGIN .rectangle-3:focus-visible {
+    border-color: #3f6849;
+    box-shadow: 0 0 0 2px rgba(63, 104, 73, 0.15);
+  }
+
+  .LOGIN .text-wrapper-2 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: 12px;
+    text-align: right;
+    display: block;
+  }
+
+  .LOGIN .frame {
+    width: 100%;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5b865f;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+    margin-top: 6px;
+  }
+
+  .LOGIN .text-wrapper-5 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .or-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .garis {
+    flex: 1;
+    border: none;
+    border-top: 1px solid rgba(155, 138, 138, 0.5);
+    margin: 0;
+  }
+
+  .or-text {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #9b8a8a;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .social-buttons {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .LOGIN .rectangle-4,
+  .LOGIN .rectangle-5 {
+    flex: 1;
+    height: 48px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    border: 1px solid #5c3d2e;
+    overflow: hidden;
+  }
+
+  .LOGIN .rectangle-4 a,
+  .LOGIN .rectangle-5 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .LOGIN .google-logo {
+    width: clamp(16px, 5vw, 40px);
+    height: auto;
+    object-fit: contain;
+  }
+
+  .LOGIN .facebook-logo {
+    width: clamp(16px, 5vw, 50px);
+    height: auto;
+    object-fit: contain;
+  }
+
+  .mobile-register-hint {
+    font-size: 13px;
+    margin-top: 2px;
+  }
+}
+
+/* desktop */
+@media (min-width: 1024px) {
+  .desktop-only {
+    display: contents;
+  }
+
+  .login-mobile-logo,
+  .mobile-register-hint {
+    display: none;
+  }
+
+
+  .left-panel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 58vw;
+    height: 100vh;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.6vh;
+    padding: 0 7vw;
+    box-sizing: border-box;
+  }
+
+  .left-welcome {
+    text-align: center;
+    margin-bottom: 0.5vh;
+  }
+
+  .LOGIN .text-wrapper {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #37623b;
+    font-size: clamp(20px, 3vw, 60px);
+    text-align: center;
+    line-height: 1.1;
+    margin: 0;
+  }
+
+  .left-welcome-sub {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #5c3d2e;
+    font-size: clamp(10px, 20px, 30px);
+    margin-top: 4px;
+  }
+
+  .LOGIN form {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8vh;
+    width: 100%;
+    max-width: clamp(240px, 28vw, 420px);
+    margin-top: 4%;
+  }
+
+  .LOGIN .text-wrapper-3,
+  .LOGIN .text-wrapper-4 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 600;
+    color: #3f6849;
+    font-size: clamp(11px, 1vw, 17px);
+    display: block;
+  }
+
+  .LOGIN .rectangle-2,
+  .LOGIN .rectangle-3 {
+    width: 100%;
+    height: 55px;
+    background-color: #fafdfa;
+    border-radius: 8px;
+    border: 1px solid #5c3d2e;
+    padding: 0 14px;
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: clamp(11px, 1vw, 16px);
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+  }
+
+  .LOGIN .rectangle-2:focus-visible,
+  .LOGIN .rectangle-3:focus-visible {
+    border-color: #3f6849;
+    box-shadow: 0 0 0 2px rgba(63, 104, 73, 0.15);
+  }
+
+  .LOGIN .text-wrapper-2 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: clamp(9px, 0.85vw, 14px);
+    text-align: right;
+    display: block;
+  }
+
+  .LOGIN .frame {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5b865f;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+    margin-top: 5%;
+  }
+
+  .LOGIN .text-wrapper-5 {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: clamp(12px, 1.3vw, 22px);
+    text-align: center;
+  }
+
+  .or-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: clamp(240px, 28vw, 420px);
+  }
+
+  .garis {
+    flex: 1;
+    border: none;
+    border-top: 1px solid rgba(155, 138, 138, 0.5);
+    margin: 0;
+  }
+
+  .or-text {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #9b8a8a;
+    font-size: clamp(10px, 0.85vw, 14px);
+    white-space: nowrap;
+  }
+
+  .social-buttons {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    max-width: clamp(240px, 28vw, 420px);
+  }
+
+  .LOGIN .rectangle-4,
+  .LOGIN .rectangle-5 {
+    flex: 1;
+    height: clamp(34px, 50px, 80px);
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    border: 1px solid #5c3d2e;
+    overflow: hidden;
+  }
+
+  .LOGIN .rectangle-4 a,
+  .LOGIN .rectangle-5 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 100%;
+  }
+
+  .LOGIN .google-logo {
+    width: clamp(16px, 5vw, 40px);
+    height: auto;
+    object-fit: contain;
+  }
+
+  .LOGIN .facebook-logo {
+    width: clamp(16px, 5vw, 50px);
+    height: auto;
+    object-fit: contain;
+  }
+
+  .LOGIN .rectangle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 42vw;
+    height: 100vh;
+    background-color: #ffffff;
+    box-shadow: -4px 0 16px rgba(0, 0, 0, 0.08);
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .right-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(10px, 1.8vh, 22px);
+    padding: 3vh 3.5vw;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .LOGIN .img {
+    width: clamp(120px, 14vw, 220px);
+    height: auto;
+  }
+
+  .right-tagline {
+    text-align: center;
+  }
+
+  .right-tagline-title {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #37623b;
+    font-size: clamp(12px, 1.2vw, 20px);
+    margin-bottom: 30px;
+  }
+
+  .right-tagline-sub {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #6b6b6b;
+    font-size: clamp(9px, 0.85vw, 14px);
+    line-height: 1.5;
+  }
+
+  .feature-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(6px, 1vh, 14px);
+  }
+
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 0.9vw, 14px);
+    background: #f6faf6;
+    border-radius: 10px;
+    padding: clamp(7px, 1vh, 12px) clamp(10px, 1vw, 16px);
+    border: 1px solid #dceede;
+  }
+
+  .feature-icon {
+    font-size: clamp(16px, 1.6vw, 26px);
+    flex-shrink: 0;
+  }
+
+  .feature-title {
+    font-family: "Krub",  sans-serif;
+    font-weight: 700;
+    color: #37623b;
+    font-size: clamp(10px, 0.9vw, 15px);
+    margin-bottom: 2px;
+  }
+
+  .feature-desc {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #7a7a7a;
+    font-size: clamp(8px, 0.75vw, 12px);
+  }
+
+  .LOGIN .div {
+    font-family: "Krub",  sans-serif;
+    font-weight: 500;
+    color: #2d1f14;
+    font-size: clamp(10px, 0.9vw, 16px);
+    text-align: center;
+  }
+
+  .LOGIN .div-wrapper {
+    width: clamp(120px, 20vw, 220px);
+    height: clamp(34px, 5.5vh, 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5b865f;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .LOGIN .text-wrapper-2:focus-visible,
+  .LOGIN .div-wrapper:focus-visible,
+  .LOGIN .rectangle-4 a:focus-visible,
+  .LOGIN .rectangle-5 a:focus-visible {
+    outline: 2px solid #4a90e2;
+    outline-offset: 4px;
+    border-radius: 8px;
+  }
+}

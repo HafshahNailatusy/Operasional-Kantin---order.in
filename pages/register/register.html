@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Register — order.in</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="register">
+      <img
+        class="background"
+        src="/TUGASAKHIR/assets/background-desktop.png"
+        alt=""
+        aria-hidden="true"
+      />
+
+      <section class="panel-left" aria-label="Login panel">
+        <img
+          class="logo"
+          src="/TUGASAKHIR/assets/Logo.png"
+          alt="order.in logo"
+        />
+        <div class="left-tagline">
+          <p class="left-tagline-title">
+            Pusat kendali untuk mengelola platform pemesanan makanan.
+          </p>
+        </div>
+        <p class="text-already">Already have an account?</p>
+        <a class="btn-login" href="/TUGASAKHIR/pages/login/login.html" aria-label="Login">
+          <span>Login</span>
+        </a>
+      </section>
+
+      <section class="panel-right" aria-labelledby="register-title">
+
+        <div class="mobile-header">
+          <img
+            class="logo"
+            src="/TUGASAKHIR/assets/Logo.png"
+            alt="order.in logo"
+          />
+        </div>
+
+        <h1 id="register-title" class="register-title">Register</h1>
+
+        <form class="register-form" href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" method="post" novalidate>
+
+          <div class="field-group">
+            <label class="field-label" for="nama">Nama</label>
+            <input
+              class="field-input"
+              id="nama"
+              name="nama"
+              type="text"
+              autocomplete="name"
+            />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="email">E-mail</label>
+            <input
+              class="field-input"
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="password">Password</label>
+            <div class="input-password-wrapper">
+              <input
+                class="field-input"
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+              />
+              <button
+                type="button"
+                class="toggle-password"
+                id="btnTogglePassword"
+                aria-label="Toggle password visibility"
+              >
+                <img 
+                  src="/TUGASAKHIR/assets/eye-visible.png" 
+                  id="eye-icon" 
+                  alt="Tampilkan Password" 
+                  style="width: 20px; height: auto; display: block;"
+                />
+              </button>
+            </div>
+          </div>
+
+          <div class="checkbox">
+            <input
+              id="terms"
+              class="checkbox-input"
+              name="terms"
+              type="checkbox"
+              checked
+            />
+            <label class="agree-with-terms" for="terms">
+              <span class="span">Agree with </span>
+              <span class="terms-and-conditions">Terms &amp; Conditions</span>
+            </label>
+          </div>
+
+          <button href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" class="btn-register" type="submit" >
+            <span>Register</span>
+          </button>
+
+          <p class="mobile-login-link">
+            Already have an account?
+            <a href="/TUGASAKHIR/pages/login/login.html">Login</a>
+          </p>
+
+          <div class="or-divider">
+            <hr class="garis" />
+            <span class="or-text">or</span>
+            <hr class="garis" />
+          </div>
+
+          <div class="social-buttons">
+            <div class="google-buttons">
+              <a href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" aria-label="Continue with Google">
+                <img class="google-logo" src="/TUGASAKHIR/assets/google.png" alt="Google" />
+              </a>
+            </div>
+            <div class="facebook-buttons">
+              <a href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" aria-label="Continue with Facebook">
+                <img class="facebook-logo" src="/TUGASAKHIR/assets/facebook-logo.png" alt="Facebook" />
+              </a>
+            </div>
+          </div>
+
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

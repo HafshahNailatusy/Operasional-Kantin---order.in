@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard Admin — order.in</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <div class="dashboard-layout">
+
+      <header class="mobile-header" aria-label="Header dashboard">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="mobile-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        <div style="width: 24px;"></div> 
+      </header>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <aside class="sidebar" id="sidebarMenu">
+        
+        <div class="sidebar-user-profile">
+          <div class="user-avatar-wrap">
+            <img src="/TUGASAKHIR/assets/exProfil.png" alt="Foto Admin" class="user-avatar" />
+          </div>
+          <div class="user-info">
+            <span class="user-name">Admin Utama</span>
+            <span class="user-username">admin.orderin</span>
+          </div>
+        </div>
+
+        <div class="sidebar-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        
+        <hr class="sidebar-divider" />
+        
+        <nav class="sidebar-nav">
+          <a href="/TUGASAKHIR/pages/dashboard-admin/dashboard-admin.html" class="nav-item active" aria-current="page">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/dashboard-putih.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Dashboard</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/profil/profil.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/profil-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Profil</span>
+          </a>
+        </nav>
+        
+        <div class="sidebar-bottom">
+          <a href="/TUGASAKHIR/pages/login/login.html" class="nav-item logout">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/keluar-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Keluar</span>
+          </a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <img class="background" src="/TUGASAKHIR/assets/background-desktop.png" alt="" aria-hidden="true" />
+
+        <div class="content-wrapper">
+          <h1 class="page-title-mobile">Dashboard</h1>
+
+          <section class="stat-cards" aria-label="Statistik hari ini">
+            <div class="stat-card">
+              <p class="stat-label">Total Penjualan (Hari Ini)</p>
+              <p class="stat-value large">Rp 2.400.000</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Total Pesanan</p>
+              <p class="stat-value">86</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Pesanan Diproses</p>
+              <p class="stat-value">15</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Pesanan Selesai</p>
+              <p class="stat-value">71</p>
+            </div>
+          </section>
+
+          <div class="bottom-grid">
+            <section class="card pesanan-card" aria-label="Pesanan terbaru">
+              <h2 class="card-title">Pesanan Terbaru</h2>
+              <hr class="card-divider" />
+              <ul class="pesanan-list">
+                <li class="pesanan-item">
+                  <span class="pesanan-id">#077</span>
+                  <span class="pesanan-time">10.45</span>
+                  <span class="badge menunggu">Menunggu</span>
+                </li>
+                <li class="pesanan-item">
+                  <span class="pesanan-id">#076</span>
+                  <span class="pesanan-time">10.40</span>
+                  <span class="badge menunggu">Menunggu</span>
+                </li>
+                <li class="pesanan-item">
+                  <span class="pesanan-id">#075</span>
+                  <span class="pesanan-time">10.35</span>
+                  <span class="badge diproses">Diproses</span>
+                </li>
+                <li class="pesanan-item">
+                  <span class="pesanan-id">#074</span>
+                  <span class="pesanan-time">10.30</span>
+                  <span class="badge diproses">Diproses</span>
+                </li>
+                <li class="pesanan-item">
+                  <span class="pesanan-id">#073</span>
+                  <span class="pesanan-time">10.25</span>
+                  <span class="badge siap">Siap</span>
+                </li>
+              </ul>
+              <a href="# class="btn-lihat-lainnya">Lihat Lainnya</a>
+            </section>
+
+            <div class="right-column">
+              <section class="card grafik-card" aria-label="Grafik penjualan">
+                <h2 class="card-title">Grafik Penjualan</h2>
+                <div class="chart-wrapper">
+                  <canvas id="grafikPenjualan"></canvas>
+                </div>
+              </section>
+
+              <section class="card notif-card" aria-label="Notifikasi sistem">
+                <h2 class="card-title">Notifikasi Sistem</h2>
+                <ul class="notif-list">
+                  <li class="notif-item">
+                    <span class="notif-text">Stok Telur menipis</span>
+                    <span class="notif-time">10 Menit Lalu</span>
+                  </li>
+                  <li class="notif-item">
+                    <span class="notif-text">Pesanan #090 dibuat</span>
+                    <span class="notif-time">10.30</span>
+                  </li>
+                  <li class="notif-item">
+                    <span class="notif-text">Pesanan #089 siap diambil</span>
+                    <span class="notif-time">10.27</span>
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="LOGIN">
+      <img
+        class="background"
+        src="/TUGASAKHIR/assets/background-desktop.png"
+        alt=""
+        aria-hidden="true"
+      />
+
+      <div class="desktop-only">
+        <section class="rectangle" aria-label="Register panel">
+          <div class="right-panel">
+            <img class="img" src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+
+            <div class="right-tagline">
+              <p class="right-tagline-title">Pusat kendali untuk mengelola platform pemesanan makanan.</p>
+            </div>
+
+            <p class="div">Don't have an account?</p>
+            <a class="div-wrapper" href="/TUGASAKHIR/pages/register/register.html" aria-label="Register">
+              <span class="text-wrapper-5">Register</span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="left-panel">
+        <img
+          class="login-mobile-logo"
+          src="/TUGASAKHIR/assets/Logo.png"
+          alt="order.in logo"
+        />
+
+        <div class="left-welcome">
+          <h1 class="text-wrapper">Login</h1>
+          <p class="left-welcome-sub">Selamat datang kembali!</p>
+        </div>
+
+        <form action="#" method="post" novalidate>
+          <label class="text-wrapper-3" for="email">E-mail</label>
+          <input
+            class="rectangle-2"
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            aria-required="true"
+            placeholder="example@gmail.com"
+          />
+          <label class="text-wrapper-4" for="password">Password</label>
+          <input
+            class="rectangle-3"
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            aria-required="true"
+            placeholder="Enter password"
+          />
+          <a class="text-wrapper-2" href="#" aria-label="Forgot password?">Forgot password?</a>
+          <button href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" class="frame" type="submit" aria-label="Login">
+            <span class="text-wrapper-5">Login</span>
+          </button>
+        </form>
+
+        <div class="or-divider">
+          <hr class="garis" />
+          <span class="or-text">or</span>
+          <hr class="garis" />
+        </div>
+
+        <div class="social-buttons">
+          <div class="rectangle-5">
+            <a href="/TUGASAKHIR/pages/dashboard-admin/dashboard-admin.html" aria-label="Continue with Google">
+              <img class="google-logo" src="/TUGASAKHIR/assets/google.png" alt="Google" />
+              <span class="social-label"></span>
+            </a>
+          </div>
+          <div class="rectangle-4">
+            <a href="/TUGASAKHIR/pages/dashboard-admin/dashboard-admin.html" aria-label="Continue with Facebook">
+              <img class="facebook-logo" src="/TUGASAKHIR/assets/facebook-logo.png" alt="Facebook" />
+              <span class="social-label"></span>
+            </a>
+          </div>
+        </div>
+        <p class="mobile-register-hint">
+          Don't have an account?
+          <a href="/TUGASAKHIR/pages/register/register.html">Register</a>
+        </p>
+      </div>
+
+    </main>
+  </body>
+</html>

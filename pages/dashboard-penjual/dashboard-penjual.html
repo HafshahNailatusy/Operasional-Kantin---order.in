@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard Penjual — order.in</title>
+    <link rel="stylesheet" href="/TUGASAKHIR/style/globals.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+
+      <header class="mobile-header">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="mobile-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        <div style="width: 24px;"></div> 
+      </header>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <aside class="sidebar" id="sidebarMenu">
+        
+        <div class="sidebar-user-profile">
+          <div class="user-avatar-wrap">
+            <img src="/TUGASAKHIR/assets/exProfil.png" alt="Foto Hafs" class="user-avatar" />
+          </div>
+          <div class="user-info">
+            <span class="user-name">hafs</span>
+            <span class="user-username">hafshah</span>
+          </div>
+        </div>
+
+        <div class="sidebar-logo">
+          <img src="/TUGASAKHIR/assets/Logo.png" alt="order.in logo" />
+        </div>
+        
+        <hr class="sidebar-divider" />
+        
+        <nav class="sidebar-nav">
+          <a href="/TUGASAKHIR/pages/dashboard-penjual/dashboard-penjual.html" class="nav-item active" aria-current="page">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/dashboard-putih.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Dashboard</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/operasional/operasional.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/operasional-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Operasional</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/status-pesanan/script.js" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/pesanan-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label nav-label-pesan">Pesanan</span>
+          </a>
+          <a href="/TUGASAKHIR/pages/profil/profil.html" class="nav-item">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/profil-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Profil</span>
+          </a>
+        </nav>
+        
+        <div class="sidebar-bottom">
+          <a href="/TUGASAKHIR/pages/login/login.html" class="nav-item logout">
+            <span class="nav-icon">
+              <img src="/TUGASAKHIR/assets/keluar-hijau.png" class="icon-img" alt="" />
+            </span>
+            <span class="nav-label">Keluar</span>
+          </a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <img class="background desktop-only" src="/TUGASAKHIR/assets/background-desktop.png" alt="" aria-hidden="true" />
+
+        <div class="content-wrapper">
+          <h1 class="mobile-title mobile-tablet-only">Dashboard</h1>
+          
+          <section class="stat-cards">
+            <div class="stat-card">
+              <p class="stat-label">Total Penjualan (Hari Ini)</p>
+              <p class="stat-value large">Rp 2.400.000</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Total Pesanan</p>
+              <p class="stat-value">86</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Pesanan Diproses</p>
+              <p class="stat-value">15</p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Pesanan Selesai</p>
+              <p class="stat-value">71</p>
+            </div>
+          </section>
+
+          <div class="bottom-grid">
+            
+            <section class="card pesanan-masuk-card">
+              <h2 class="card-title">Pesanan Masuk</h2>
+              <div class="pesanan-scroll-container">
+                <ul class="pesanan-masuk-list">
+                  <li class="pesanan-masuk-item">
+                    <div class="pm-info">
+                      <div class="pm-top">
+                        <span class="pm-id">#077</span>
+                        <span class="pm-nama">Nasi Goreng Ayam</span>
+                      </div>
+                      <div class="pm-bottom">
+                        <span class="pm-waktu">10.25</span>
+                        <span class="pm-detail-text">2 item – Dini</span>
+                      </div>
+                    </div>
+                    <div class="pm-actions">
+                      <span class="badge menunggu">MENUNGGU</span>
+                      <button class="btn-proses">Proses</button>
+                      <button class="btn-detail">Detail</button>
+                    </div>
+                  </li>
+
+                  <li class="pesanan-masuk-item">
+                    <div class="pm-info">
+                      <div class="pm-top">
+                        <span class="pm-id">#076</span>
+                        <span class="pm-nama">Sup Ayam</span>
+                      </div>
+                      <div class="pm-bottom">
+                        <span class="pm-waktu">10.20</span>
+                        <span class="pm-detail-text">1 item – Toto</span>
+                      </div>
+                    </div>
+                    <div class="pm-actions">
+                      <span class="badge menunggu">MENUNGGU</span>
+                      <button class="btn-proses">Proses</button>
+                      <button class="btn-detail">Detail</button>
+                    </div>
+                  </li>
+
+                  <li class="pesanan-masuk-item">
+                    <div class="pm-info">
+                      <div class="pm-top">
+                        <span class="pm-id">#075</span>
+                        <span class="pm-nama">Ayam Geprek</span>
+                      </div>
+                      <div class="pm-bottom">
+                        <span class="pm-waktu">10.15</span>
+                        <span class="pm-detail-text">1 item – Pani</span>
+                      </div>
+                    </div>
+                    <div class="pm-actions">
+                      <span class="badge menunggu">MENUNGGU</span>
+                      <button class="btn-proses">Proses</button>
+                      <button class="btn-detail">Detail</button>
+                    </div>
+                  </li>
+
+                  <li class="pesanan-masuk-item">
+                    <div class="pm-info">
+                      <div class="pm-top">
+                        <span class="pm-id">#074</span>
+                        <span class="pm-nama">Bakso</span>
+                      </div>
+                      <div class="pm-bottom">
+                        <span class="pm-waktu">10.10</span>
+                        <span class="pm-detail-text">1 item – Yaya</span>
+                      </div>
+                    </div>
+                    <div class="pm-actions">
+                      <span class="badge menunggu">MENUNGGU</span>
+                      <button class="btn-proses">Proses</button>
+                      <button class="btn-detail">Detail</button>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </section>
+
+            <div class="right-column">
+              <section class="card aksi-card">
+                <div class="aksi-grid">
+                  <a href="#" class="aksi-item">
+                    <div class="aksi-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19" />
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                      </svg>
+                    </div>
+                    <span class="aksi-label">Tambah Pesanan</span>
+                  </a>
+                  <a href="#" class="aksi-item">
+                    <div class="aksi-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="5" y="2" width="14" height="20" rx="2" />
+                        <line x1="9" y1="7" x2="15" y2="7" />
+                        <line x1="9" y1="11" x2="15" y2="11" />
+                        <line x1="9" y1="15" x2="13" y2="15" />
+                      </svg>
+                    </div>
+                    <span class="aksi-label">Lihat Pesanan</span>
+                  </a>
+                  <a href="#" class="aksi-item">
+                    <div class="aksi-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 11l19-9-9 19-2-8-8-2z" />
+                      </svg>
+                    </div>
+                    <span class="aksi-label">Daftar Menu</span>
+                  </a>
+                  <a href="#" class="aksi-item">
+                    <div class="aksi-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="14" rx="2" />
+                        <line x1="2" y1="10" x2="22" y2="10" />
+                      </svg>
+                    </div>
+                    <span class="aksi-label">Detail Transaksi</span>
+                  </a>
+                </div>
+              </section>
+
+              <section class="card menu-card">
+                <h2 class="card-title">Menu Favorit</h2>
+                <div class="menu-grid">
+                  <div class="menu-item">
+                    <div class="menu-img-wrap">
+                      <img src="/TUGASAKHIR/assets/nasi-goreng.png" alt="Nasi Goreng Ikan Asin" />
+                    </div>
+                    <p class="menu-nama">Nasi Goreng Ikan Asin</p>
+                    <p class="menu-harga">Rp 13.000</p>
+                  </div>
+                  <div class="menu-item">
+                    <div class="menu-img-wrap">
+                      <img src="/TUGASAKHIR/assets/ayam-geprek.png" alt="Ayam Geprek" />
+                    </div>
+                    <p class="menu-nama">Ayam Geprek</p>
+                    <p class="menu-harga">Rp 14.000</p>
+                  </div>
+                  <div class="menu-item">
+                    <div class="menu-img-wrap">
+                      <img src="/TUGASAKHIR/assets/sup-ayam.png" alt="Sup Ayam" />
+                    </div>
+                    <p class="menu-nama">Sup Ayam</p>
+                    <p class="menu-harga">Rp 15.000</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+          </div>
+        </div>
+      </main>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
